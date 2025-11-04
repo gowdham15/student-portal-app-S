@@ -10,13 +10,38 @@ The **Student Portal App** is a web-based platform designed to help students acc
 - Admin dashboard for managing student data  
 
 ## Technologies Used
-- Python  
-- Flask / Django  
-- HTML, CSS, JavaScript  
-- SQLite / MySQL  
+- Python    
+- HTML, CSS,
+- JavaScript  
+- SQL / MySQL  
 
 ## Installation
 1. Clone the repository  
    ```bash
-   git clone https://github.com/gowdham15/student-portal-app.git
+   git clone https://github.com/<user name>/student-portal-app.git
    cd student-portal-app
+
+2.Create a virtual environment and activate it
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+3.Install dependencies
+   pip install -r requirements.txt
+
+4.Run the application
+   python app.py
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
